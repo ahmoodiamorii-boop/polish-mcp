@@ -22607,7 +22607,7 @@ import path3 from "node:path";
 var result = (value) => ({ content: [{ type: "text", text: JSON.stringify(value, null, 2) }], structuredContent: { result: value } });
 var textLimit = string2().max(2e6);
 function createServer() {
-  const server = new McpServer({ name: "polish", version: "0.1.0" });
+  const server = new McpServer({ name: "polish", version: "0.1.1" });
   server.registerTool("polish_format_file", { description: "Format one safely detected source file with an installed deterministic formatter. Writes atomically; dryRun returns a preview.", inputSchema: object({ path: string2(), dryRun: boolean2().optional(), backup: boolean2().optional() }) }, async ({ path: target, dryRun, backup }) => result(await formatFile(target, { dryRun, backup })));
   server.registerTool("polish_format_files", { description: "Format a bounded collection of files. Each file is independently detected and safely processed.", inputSchema: object({ paths: array(string2()).min(1).max(200), dryRun: boolean2().optional() }) }, async ({ paths, dryRun }) => result(await formatFiles(paths, { dryRun })));
   server.registerTool("polish_format_project", { description: "Scan and format a project while skipping generated, hidden, protected and ignored directories. Supports dry run.", inputSchema: object({ root: string2(), exclude: array(string2()).optional(), dryRun: boolean2().optional() }) }, async ({ root, exclude, dryRun }) => {
@@ -22684,7 +22684,7 @@ ${untracked.stdout}`.split(/\r?\n/).filter(Boolean))].map((f) => path3.resolve(r
       return result({ backups: [] });
     }
   });
-  server.registerTool("polish_status", { description: "Return server version and operation mode.", inputSchema: object({}) }, async () => result({ name: "polish", version: "0.1.0", transport: "stdio", localOnly: true }));
+  server.registerTool("polish_status", { description: "Return server version and operation mode.", inputSchema: object({}) }, async () => result({ name: "polish", version: "0.1.1", transport: "stdio", localOnly: true }));
   return server;
 }
 async function startServer() {

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "polish",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Use local deterministic formatters and code readability checks through Polish tools.",
   "license": "MIT",
   "keywords": ["formatting", "code-quality", "developer-tools"],
@@ -14,6 +14,9 @@
         "longDescription": "Run deterministic installed formatters and basic readability checks on local source files. Formatting and tool availability depend on installed formatter binaries.",
         "developerName": "Polish contributors",
         "category": "Productivity",
+        "brandColor": "#5B6CFF",
+        "composerIcon": "./assets/polish-icon.svg",
+        "logo": "./assets/polish-icon.svg",
         "capabilities": [],
         "defaultPrompt": "Use Polish to check the project formatting rules and format only files relevant to this task."
       }

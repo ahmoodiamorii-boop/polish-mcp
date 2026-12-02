@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="tile" x1="44" y1="28" x2="468" y2="492" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#242A58"/>
+      <stop offset="1" stop-color="#10142D"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="176" y1="154" x2="358" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFF"/>
+      <stop offset="1" stop-color="#C7D0FF"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="345" y1="104" x2="420" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FF3E4"/>
+      <stop offset="1" stop-color="#43CDBF"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="132" fill="url(#tile)"/>
+  <path d="M201 178 132 256l69 78" stroke="url(#shine)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m311 178 69 78-69 78" stroke="url(#shine)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m278 158-45 196" stroke="#8D9AFF" stroke-width="24" stroke-linecap="round"/>
+  <path d="M381 91c8 30 17 39 47 47-30 8-39 17-47 47-8-30-17-39-47-47 30-8 39-17 47-47Z" fill="url(#spark)"/>
+  <circle cx="112" cy="132" r="9" fill="#8FF3E4" opacity=".75"/>
+  <circle cx="402" cy="376" r="7" fill="#AAB4FF" opacity=".68"/>
+</svg>

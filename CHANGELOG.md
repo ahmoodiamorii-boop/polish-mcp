@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Add a branded icon for the Codex plugin listing and composer.
+
 ## 0.1.0
 
 - Initial TypeScript CLI and stdio MCP server.
