@@ -1,7 +1,7 @@
 {
   "name": "polish-mcp",
   "interface": {
-    "displayName": "Polish MCP"
+    "displayName": "Polish"
   },
   "plugins": [
     {

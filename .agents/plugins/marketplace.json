@@ -1,0 +1,20 @@
+{
+  "name": "polish-mcp",
+  "interface": {
+    "displayName": "Polish"
+  },
+  "plugins": [
+    {
+      "name": "polish",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
     "polish": {
       "type": "stdio",
       "command": "node",
-      "args": ["${PLUGIN_ROOT}/dist/cli.js", "mcp"],
+      "args": ["${PLUGIN_ROOT}/dist/polish.js", "mcp"],
       "cwd": "${PLUGIN_ROOT}"
     }
   }

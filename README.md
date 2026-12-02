@@ -20,14 +20,14 @@ Run these commands in the project directory. `npm link` modifies the global npm 
 
 ## Codex plugin
 
-The repo includes a Codex plugin manifest, local MCP wiring, and the `polish-code-quality` skill. After dependencies are installed and the build succeeds, add this repository as a marketplace:
+The repo includes a Codex plugin manifest, a bundled local tool server, and the `polish-code-quality` skill. Install the plugin marketplace from GitHub:
 
 ```powershell
-codex plugin marketplace add C:\Projects\PolishMCP
+codex plugin marketplace add ahmoodiamorii-boop/polish-mcp --ref main
 codex plugin marketplace list
 ```
 
-The plugin starts the local MCP process from `${PLUGIN_ROOT}/dist/cli.js`. Install dependencies and build first in each clone with `npm install` and `npm run build`. See [plugin setup](docs/PLUGIN.md).
+The plugin bundles its runtime, so plugin users do not need to install npm packages or build the project. Node.js 20 or newer and formatter executables for the languages they use are still required. See [plugin setup](docs/PLUGIN.md).
 
 ## Use
 
