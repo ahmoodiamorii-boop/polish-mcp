@@ -1,0 +1,12 @@
+{
+  "name": "polish-mcp",
+  "version": "0.1.0",
+  "description": "Local-first MCP server and CLI for safe, deterministic code formatting and quality checks",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "polish": "./dist/cli.js" },
+  "scripts": { "build": "tsc -p tsconfig.json", "start": "node dist/cli.js mcp", "test": "npm run build && node --test dist" },
+  "dependencies": { "@modelcontextprotocol/server": "^2.0.0", "zod": "^4.0.0" },
+  "devDependencies": { "@types/node": "^24.0.0", "typescript": "^6.0.0" }
+}
